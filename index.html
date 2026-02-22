@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FocusFlow - Smart Study Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎯 FocusFlow</h1>
+
+    <div class="timer">
+        <h2 id="time">25:00</h2>
+        <button onclick="startTimer()">Start</button>
+        <button onclick="resetTimer()">Reset</button>
+    </div>
+
+    <div class="tasks">
+        <h2>📌 Tasks</h2>
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addTask()">Add Task</button>
+        <ul id="taskList"></ul>
+    </div>
+
+    <div class="stats">
+        <h3>Completed Study Sessions: <span id="sessionCount">0</span></h3>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
